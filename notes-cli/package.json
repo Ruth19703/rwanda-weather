@@ -12,8 +12,8 @@
     "node": ">=22.12.0"
   },
   "scripts": {
-    "start": "node notes.js",
-    "dev": "node --watch notes.js",
+    "start": "node init && node notes.js",
+    "dev": "node init && node --watch notes.js",
     "format": "prettier --write \"*.js\" \"package.json\""
   },
   "dependencies": {
